@@ -1,0 +1,5 @@
+admin.team+alerts@org-mail.net
+ananya.sharma@example.com
+rohit.verma123@gmail.com
+services@codealpha.tech
+support_desk@company.co.in

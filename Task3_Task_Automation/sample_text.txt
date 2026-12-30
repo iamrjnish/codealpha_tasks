@@ -1,0 +1,13 @@
+Hello Team,
+
+Please forward the final project updates to ananya.sharma@example.com and
+rohit.verma123@gmail.com before Friday.
+
+For internship queries, contact services@codealpha.tech or
+support_desk@company.co.in.
+
+Note: ananya.sharma@example.com is also copied on the review thread.
+Invalid entries like user@, @domain.com, and plain-text should be ignored.
+
+Regards,
+Admin (admin.team+alerts@org-mail.net)
